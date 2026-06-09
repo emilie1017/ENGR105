@@ -1,7 +1,7 @@
 **HW6: Image & statistical analysis 
 Purpose of this assignment: analyze cell image data to extract object contours, area, centroid position, and brightness.
 
-Cell images: There are a total of 20 image files: we’re looking at two cell types (type 1 and type 2), five cells per type, 
+Cell images: There are a total of 20 image files- we’re looking at two cell types (type 1 and type 2), five cells per type, 
 two timepoints (0 min and 10 min) per cell.
 
 Analyzing cell movement from microscopy:
